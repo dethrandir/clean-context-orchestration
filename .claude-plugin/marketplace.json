@@ -1,0 +1,37 @@
+{
+  "name": "clean-context-orchestration",
+  "owner": {
+    "name": "Bekir Efe Öztürk",
+    "url": "https://github.com/dethrandir"
+  },
+  "metadata": {
+    "description": "Orchestrate multi-repo or high-volume single-repo development sweeps using parallel worker subagents while keeping the coordinator's context clean, with strict branch/PR/CI discipline and model-agnostic lower-tier worker recommendations.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "clean-context-orchestration",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Orchestrate multi-repo or high-volume single-repo development sweeps using parallel worker subagents while keeping the coordinator's context clean, with strict branch/PR/CI discipline and model-agnostic lower-tier worker recommendations.",
+      "author": {
+        "name": "Bekir Efe Öztürk",
+        "url": "https://github.com/dethrandir"
+      },
+      "homepage": "https://github.com/dethrandir/clean-context-orchestration",
+      "repository": "https://github.com/dethrandir/clean-context-orchestration",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "orchestration",
+        "multi-agent",
+        "subagents",
+        "context-management",
+        "multi-repo",
+        "pull-requests",
+        "ci-cd"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

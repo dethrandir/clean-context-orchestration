@@ -1,0 +1,24 @@
+{
+  "$schema": "https://code.claude.com/schemas/plugin.schema.json",
+  "name": "clean-context-orchestration",
+  "displayName": "Clean-Context Multi-Agent Orchestration",
+  "version": "1.0.0",
+  "description": "Orchestrate multi-repo or high-volume single-repo development sweeps using parallel worker subagents while keeping the coordinator's context clean, with strict branch/PR/CI discipline and model-agnostic lower-tier worker recommendations.",
+  "author": {
+    "name": "Bekir Efe Öztürk",
+    "url": "https://github.com/dethrandir"
+  },
+  "homepage": "https://github.com/dethrandir/clean-context-orchestration",
+  "repository": "https://github.com/dethrandir/clean-context-orchestration",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "orchestration",
+    "multi-agent",
+    "subagents",
+    "context-management",
+    "multi-repo",
+    "pull-requests",
+    "ci-cd"
+  ]
+}
